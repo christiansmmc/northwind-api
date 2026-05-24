@@ -1,0 +1,15 @@
+{
+  "name": "@northwind/api",
+  "version": "0.4.2",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "lint": "eslint src --ext .ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "vitest": "^1.6.0",
+    "eslint": "^9.0.0"
+  }
+}
